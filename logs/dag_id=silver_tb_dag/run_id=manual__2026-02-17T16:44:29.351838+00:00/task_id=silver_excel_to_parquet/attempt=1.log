@@ -1,0 +1,538 @@
+[2026-02-17T20:44:33.041+0400] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: silver_tb_dag.silver_excel_to_parquet manual__2026-02-17T16:44:29.351838+00:00 [queued]>
+[2026-02-17T20:44:33.043+0400] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: silver_tb_dag.silver_excel_to_parquet manual__2026-02-17T16:44:29.351838+00:00 [queued]>
+[2026-02-17T20:44:33.044+0400] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-17T20:44:33.057+0400] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): silver_excel_to_parquet> on 2026-02-17 16:44:29.351838+00:00
+[2026-02-17T20:44:33.059+0400] {standard_task_runner.py:60} INFO - Started process 3183 to run task
+[2026-02-17T20:44:33.061+0400] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'silver_tb_dag', 'silver_excel_to_parquet', 'manual__2026-02-17T16:44:29.351838+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/silver_dag.py', '--cfg-path', '/tmp/tmpbh7487ph']
+[2026-02-17T20:44:33.063+0400] {standard_task_runner.py:88} INFO - Job 7: Subtask silver_excel_to_parquet
+[2026-02-17T20:44:33.095+0400] {task_command.py:423} INFO - Running <TaskInstance: silver_tb_dag.silver_excel_to_parquet manual__2026-02-17T16:44:29.351838+00:00 [running]> on host LAPTOP-AP1CJDDA.localdomain
+[2026-02-17T20:44:33.140+0400] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='silver_tb_dag' AIRFLOW_CTX_TASK_ID='silver_excel_to_parquet' AIRFLOW_CTX_EXECUTION_DATE='2026-02-17T16:44:29.351838+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-17T16:44:29.351838+00:00'
+[2026-02-17T20:44:33.141+0400] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-02-17T20:44:33.141+0400] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', '/home/sahiba/anaconda3/envs/airflow/bin/spark-submit /home/sahiba/airflow-medical/spark_jobs/silver_transform.py']
+[2026-02-17T20:44:33.146+0400] {subprocess.py:86} INFO - Output:
+[2026-02-17T20:44:33.359+0400] {subprocess.py:93} INFO - WARNING: Using incubator modules: jdk.incubator.vector
+[2026-02-17T20:44:34.094+0400] {subprocess.py:93} INFO - Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+[2026-02-17T20:44:34.107+0400] {subprocess.py:93} INFO - 26/02/17 20:44:34 WARN Utils: Your hostname, LAPTOP-AP1CJDDA, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+[2026-02-17T20:44:34.109+0400] {subprocess.py:93} INFO - 26/02/17 20:44:34 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+[2026-02-17T20:44:35.059+0400] {subprocess.py:93} INFO - Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+[2026-02-17T20:44:35.061+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkContext: Running Spark version 4.1.1
+[2026-02-17T20:44:35.062+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-02-17T20:44:35.062+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkContext: Java version 17.0.18+8-Ubuntu-124.04.1
+[2026-02-17T20:44:35.126+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-02-17T20:44:35.168+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO ResourceUtils: ==============================================================
+[2026-02-17T20:44:35.169+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2026-02-17T20:44:35.169+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO ResourceUtils: ==============================================================
+[2026-02-17T20:44:35.169+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkContext: Submitted application: TB Silver
+[2026-02-17T20:44:35.214+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing view acls to: sahiba
+[2026-02-17T20:44:35.214+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing modify acls to: sahiba
+[2026-02-17T20:44:35.215+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing view acls groups to: sahiba
+[2026-02-17T20:44:35.215+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing modify acls groups to: sahiba
+[2026-02-17T20:44:35.216+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: sahiba groups with view permissions: EMPTY; users with modify permissions: sahiba; groups with modify permissions: EMPTY; RPC SSL disabled
+[2026-02-17T20:44:35.441+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Utils: Successfully started service 'sparkDriver' on port 33471.
+[2026-02-17T20:44:35.465+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkEnv: Registering MapOutputTracker
+[2026-02-17T20:44:35.476+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkEnv: Registering BlockManagerMaster
+[2026-02-17T20:44:35.489+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2026-02-17T20:44:35.490+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2026-02-17T20:44:35.494+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2026-02-17T20:44:35.515+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-71503c87-d2cb-44f5-99bf-747ba748db32
+[2026-02-17T20:44:35.534+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SparkEnv: Registering OutputCommitCoordinator
+[2026-02-17T20:44:35.634+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2026-02-17T20:44:35.707+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+[2026-02-17T20:44:35.762+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2026-02-17T20:44:35.764+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO ResourceProfile: Limiting resource is cpu
+[2026-02-17T20:44:35.765+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2026-02-17T20:44:35.775+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing view acls to: sahiba
+[2026-02-17T20:44:35.775+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing modify acls to: sahiba
+[2026-02-17T20:44:35.775+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing view acls groups to: sahiba
+[2026-02-17T20:44:35.776+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: Changing modify acls groups to: sahiba
+[2026-02-17T20:44:35.776+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: sahiba groups with view permissions: EMPTY; users with modify permissions: sahiba; groups with modify permissions: EMPTY; RPC SSL disabled
+[2026-02-17T20:44:35.865+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Executor: Starting executor ID driver on host 10.255.255.254
+[2026-02-17T20:44:35.865+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-02-17T20:44:35.865+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Executor: Java version 17.0.18+8-Ubuntu-124.04.1
+[2026-02-17T20:44:35.870+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+[2026-02-17T20:44:35.871+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@55b815db for default.
+[2026-02-17T20:44:35.886+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40083.
+[2026-02-17T20:44:35.894+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO NettyBlockTransferService: Server created on 10.255.255.254:40083
+[2026-02-17T20:44:35.896+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2026-02-17T20:44:35.906+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 40083, None)
+[2026-02-17T20:44:35.913+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:40083 with 434.4 MiB RAM, BlockManagerId(driver, 10.255.255.254, 40083, None)
+[2026-02-17T20:44:35.915+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 40083, None)
+[2026-02-17T20:44:35.916+0400] {subprocess.py:93} INFO - 26/02/17 20:44:35 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 40083, None)
+[2026-02-17T20:44:42.237+0400] {subprocess.py:93} INFO - 26/02/17 20:44:42 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+[2026-02-17T20:44:42.242+0400] {subprocess.py:93} INFO - 26/02/17 20:44:42 INFO SharedState: Warehouse path is 'file:/tmp/airflowtmpic828kp0/spark-warehouse'.
+[2026-02-17T20:44:46.056+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO ParquetUtils: Using default output committer for Parquet: org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:46.073+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:46.073+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:46.074+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:46.074+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:46.074+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:46.075+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:46.358+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO CodeGenerator: Code generated in 166.119859 ms
+[2026-02-17T20:44:46.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+[2026-02-17T20:44:46.390+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO DAGScheduler: Got job 0 (parquet at NativeMethodAccessorImpl.java:0) with 22 output partitions
+[2026-02-17T20:44:46.391+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO DAGScheduler: Final stage: ResultStage 0 (parquet at NativeMethodAccessorImpl.java:0)
+[2026-02-17T20:44:46.391+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO DAGScheduler: Parents of final stage: List()
+[2026-02-17T20:44:46.392+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO DAGScheduler: Missing parents: List()
+[2026-02-17T20:44:46.394+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO DAGScheduler: Missing parents found for ResultStage 0: List()
+[2026-02-17T20:44:46.394+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[6] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+[2026-02-17T20:44:46.458+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2026-02-17T20:44:46.471+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 252.5 KiB, free 434.2 MiB)
+[2026-02-17T20:44:46.489+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 90.3 KiB, free 434.1 MiB)
+[2026-02-17T20:44:46.493+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO SparkContext: Created broadcast 0 from broadcast at DAGScheduler.scala:1686
+[2026-02-17T20:44:46.505+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO DAGScheduler: Submitting 22 missing tasks from ResultStage 0 (MapPartitionsRDD[6] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+[2026-02-17T20:44:46.507+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSchedulerImpl: Adding task set 0.0 with 22 tasks resource profile 0
+[2026-02-17T20:44:46.530+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (10.255.255.254,executor driver, partition 0, PROCESS_LOCAL, 249111 bytes)
+[2026-02-17T20:44:46.533+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (10.255.255.254,executor driver, partition 1, PROCESS_LOCAL, 362898 bytes)
+[2026-02-17T20:44:46.534+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2) (10.255.255.254,executor driver, partition 2, PROCESS_LOCAL, 249012 bytes)
+[2026-02-17T20:44:46.534+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3) (10.255.255.254,executor driver, partition 3, PROCESS_LOCAL, 375529 bytes)
+[2026-02-17T20:44:46.535+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 4.0 in stage 0.0 (TID 4) (10.255.255.254,executor driver, partition 4, PROCESS_LOCAL, 244186 bytes)
+[2026-02-17T20:44:46.535+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 5.0 in stage 0.0 (TID 5) (10.255.255.254,executor driver, partition 5, PROCESS_LOCAL, 365181 bytes)
+[2026-02-17T20:44:46.537+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 6.0 in stage 0.0 (TID 6) (10.255.255.254,executor driver, partition 6, PROCESS_LOCAL, 247780 bytes)
+[2026-02-17T20:44:46.537+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 7.0 in stage 0.0 (TID 7) (10.255.255.254,executor driver, partition 7, PROCESS_LOCAL, 360986 bytes)
+[2026-02-17T20:44:46.538+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 8.0 in stage 0.0 (TID 8) (10.255.255.254,executor driver, partition 8, PROCESS_LOCAL, 241149 bytes)
+[2026-02-17T20:44:46.538+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 9.0 in stage 0.0 (TID 9) (10.255.255.254,executor driver, partition 9, PROCESS_LOCAL, 355880 bytes)
+[2026-02-17T20:44:46.539+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 10.0 in stage 0.0 (TID 10) (10.255.255.254,executor driver, partition 10, PROCESS_LOCAL, 362650 bytes)
+[2026-02-17T20:44:46.539+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 11.0 in stage 0.0 (TID 11) (10.255.255.254,executor driver, partition 11, PROCESS_LOCAL, 250531 bytes)
+[2026-02-17T20:44:46.540+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 12.0 in stage 0.0 (TID 12) (10.255.255.254,executor driver, partition 12, PROCESS_LOCAL, 367927 bytes)
+[2026-02-17T20:44:46.541+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 13.0 in stage 0.0 (TID 13) (10.255.255.254,executor driver, partition 13, PROCESS_LOCAL, 264137 bytes)
+[2026-02-17T20:44:46.541+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 14.0 in stage 0.0 (TID 14) (10.255.255.254,executor driver, partition 14, PROCESS_LOCAL, 392932 bytes)
+[2026-02-17T20:44:46.542+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 15.0 in stage 0.0 (TID 15) (10.255.255.254,executor driver, partition 15, PROCESS_LOCAL, 265684 bytes)
+[2026-02-17T20:44:46.542+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 16.0 in stage 0.0 (TID 16) (10.255.255.254,executor driver, partition 16, PROCESS_LOCAL, 392965 bytes)
+[2026-02-17T20:44:46.543+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 17.0 in stage 0.0 (TID 17) (10.255.255.254,executor driver, partition 17, PROCESS_LOCAL, 262830 bytes)
+[2026-02-17T20:44:46.543+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 18.0 in stage 0.0 (TID 18) (10.255.255.254,executor driver, partition 18, PROCESS_LOCAL, 383978 bytes)
+[2026-02-17T20:44:46.544+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 19.0 in stage 0.0 (TID 19) (10.255.255.254,executor driver, partition 19, PROCESS_LOCAL, 250206 bytes)
+[2026-02-17T20:44:46.544+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 20.0 in stage 0.0 (TID 20) (10.255.255.254,executor driver, partition 20, PROCESS_LOCAL, 372917 bytes)
+[2026-02-17T20:44:46.545+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO TaskSetManager: Starting task 21.0 in stage 0.0 (TID 21) (10.255.255.254,executor driver, partition 21, PROCESS_LOCAL, 320526 bytes)
+[2026-02-17T20:44:46.555+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 1.0 in stage 0.0 (TID 1)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 4.0 in stage 0.0 (TID 4)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 6.0 in stage 0.0 (TID 6)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 3.0 in stage 0.0 (TID 3)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 8.0 in stage 0.0 (TID 8)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 9.0 in stage 0.0 (TID 9)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 7.0 in stage 0.0 (TID 7)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 5.0 in stage 0.0 (TID 5)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 2.0 in stage 0.0 (TID 2)
+[2026-02-17T20:44:46.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 10.0 in stage 0.0 (TID 10)
+[2026-02-17T20:44:46.557+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 11.0 in stage 0.0 (TID 11)
+[2026-02-17T20:44:46.558+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 12.0 in stage 0.0 (TID 12)
+[2026-02-17T20:44:46.558+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 13.0 in stage 0.0 (TID 13)
+[2026-02-17T20:44:46.558+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 14.0 in stage 0.0 (TID 14)
+[2026-02-17T20:44:46.559+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 15.0 in stage 0.0 (TID 15)
+[2026-02-17T20:44:46.559+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 16.0 in stage 0.0 (TID 16)
+[2026-02-17T20:44:46.560+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 17.0 in stage 0.0 (TID 17)
+[2026-02-17T20:44:46.561+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 18.0 in stage 0.0 (TID 18)
+[2026-02-17T20:44:46.561+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 20.0 in stage 0.0 (TID 20)
+[2026-02-17T20:44:46.561+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 19.0 in stage 0.0 (TID 19)
+[2026-02-17T20:44:46.561+0400] {subprocess.py:93} INFO - 26/02/17 20:44:46 INFO Executor: Running task 21.0 in stage 0.0 (TID 21)
+[2026-02-17T20:44:47.376+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodeGenerator: Code generated in 36.016353 ms
+[2026-02-17T20:44:47.380+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.380+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.380+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.381+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.382+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.383+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.384+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.385+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.385+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.385+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.385+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.385+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.386+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.386+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.387+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.387+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.387+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.388+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.388+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.388+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.388+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.389+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.389+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.389+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.389+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.390+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.391+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.391+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.391+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.392+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.392+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.393+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.394+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.394+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.398+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.399+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.399+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.399+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.399+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.399+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.402+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.407+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.411+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.412+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.413+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.413+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.415+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.421+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.423+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.423+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.423+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.424+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.424+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.424+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.424+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.425+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.428+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.429+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.431+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.435+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.436+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.436+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.436+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.436+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.436+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.437+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.447+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.448+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.451+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.452+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.452+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.464+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.468+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.469+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.471+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.471+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.472+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.472+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.487+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.488+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.488+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.488+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.488+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.488+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.491+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.511+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.512+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.517+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+[2026-02-17T20:44:47.517+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+[2026-02-17T20:44:47.519+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+[2026-02-17T20:44:47.620+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.620+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.621+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.627+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.628+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.628+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.632+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.633+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.653+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.653+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.653+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.654+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.654+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.654+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.655+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.656+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.658+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.658+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.662+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.663+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.663+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.664+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.668+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.673+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.714+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.716+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.716+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.717+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.718+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.718+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.719+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.719+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.719+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.720+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.720+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.723+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.723+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.723+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.723+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.723+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.727+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.728+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.728+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.728+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.728+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.741+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.744+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.744+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.744+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.745+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.745+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.771+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.774+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.775+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.808+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.809+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.811+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.824+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.824+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.824+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.824+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.825+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.825+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.825+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.825+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.825+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.825+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.826+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.826+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.826+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.827+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.828+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.828+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.828+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.828+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.828+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.842+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.848+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.848+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.849+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.864+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.865+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecConfig: Compression: SNAPPY
+[2026-02-17T20:44:47.866+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+[2026-02-17T20:44:47.873+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:47.884+0400] {subprocess.py:93} INFO - 26/02/17 20:44:47 INFO CodecPool: Got brand-new compressor [.snappy]
+[2026-02-17T20:44:48.129+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.130+0400] {subprocess.py:93} INFO - Scaling row group sizes to 95.00% for 8 writers
+[2026-02-17T20:44:48.131+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.132+0400] {subprocess.py:93} INFO - Scaling row group sizes to 84.44% for 9 writers
+[2026-02-17T20:44:48.134+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.134+0400] {subprocess.py:93} INFO - Scaling row group sizes to 76.00% for 10 writers
+[2026-02-17T20:44:48.136+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.137+0400] {subprocess.py:93} INFO - Scaling row group sizes to 69.09% for 11 writers
+[2026-02-17T20:44:48.139+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.140+0400] {subprocess.py:93} INFO - Scaling row group sizes to 63.33% for 12 writers
+[2026-02-17T20:44:48.143+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.143+0400] {subprocess.py:93} INFO - Scaling row group sizes to 58.46% for 13 writers
+[2026-02-17T20:44:48.146+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.147+0400] {subprocess.py:93} INFO - Scaling row group sizes to 54.29% for 14 writers
+[2026-02-17T20:44:48.150+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.150+0400] {subprocess.py:93} INFO - Scaling row group sizes to 50.67% for 15 writers
+[2026-02-17T20:44:48.157+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.157+0400] {subprocess.py:93} INFO - Scaling row group sizes to 47.50% for 16 writers
+[2026-02-17T20:44:48.162+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.162+0400] {subprocess.py:93} INFO - Scaling row group sizes to 44.71% for 17 writers
+[2026-02-17T20:44:48.169+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.169+0400] {subprocess.py:93} INFO - Scaling row group sizes to 42.22% for 18 writers
+[2026-02-17T20:44:48.182+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.183+0400] {subprocess.py:93} INFO - Scaling row group sizes to 40.00% for 19 writers
+[2026-02-17T20:44:48.197+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.197+0400] {subprocess.py:93} INFO - Scaling row group sizes to 38.00% for 20 writers
+[2026-02-17T20:44:48.211+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.212+0400] {subprocess.py:93} INFO - Scaling row group sizes to 36.19% for 21 writers
+[2026-02-17T20:44:48.232+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:48.233+0400] {subprocess.py:93} INFO - Scaling row group sizes to 34.55% for 22 writers
+[2026-02-17T20:44:48.563+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 893, boot = 576, init = 305, finish = 12
+[2026-02-17T20:44:48.597+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 784, boot = 526, init = 244, finish = 14
+[2026-02-17T20:44:48.631+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 912, boot = 568, init = 336, finish = 8
+[2026-02-17T20:44:48.632+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 801, boot = 534, init = 248, finish = 19
+[2026-02-17T20:44:48.641+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 899, boot = 543, init = 347, finish = 9
+[2026-02-17T20:44:48.642+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 839, boot = 587, init = 230, finish = 22
+[2026-02-17T20:44:48.642+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 855, boot = 548, init = 294, finish = 13
+[2026-02-17T20:44:48.642+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 834, boot = 497, init = 321, finish = 16
+[2026-02-17T20:44:48.645+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 980, boot = 613, init = 358, finish = 9
+[2026-02-17T20:44:48.647+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 813, boot = 512, init = 273, finish = 28
+[2026-02-17T20:44:48.664+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 794, boot = 553, init = 230, finish = 11
+[2026-02-17T20:44:48.666+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 884, boot = 516, init = 356, finish = 12
+[2026-02-17T20:44:48.678+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 826, boot = 507, init = 302, finish = 17
+[2026-02-17T20:44:48.679+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 886, boot = 599, init = 270, finish = 17
+[2026-02-17T20:44:48.702+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 860, boot = 559, init = 285, finish = 16
+[2026-02-17T20:44:48.703+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 1038, boot = 654, init = 373, finish = 11
+[2026-02-17T20:44:48.704+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 811, boot = 539, init = 256, finish = 16
+[2026-02-17T20:44:48.706+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 1024, boot = 647, init = 364, finish = 13
+[2026-02-17T20:44:48.707+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 948, boot = 631, init = 300, finish = 17
+[2026-02-17T20:44:48.708+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 867, boot = 530, init = 324, finish = 13
+[2026-02-17T20:44:48.722+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 900, boot = 503, init = 373, finish = 24
+[2026-02-17T20:44:48.734+0400] {subprocess.py:93} INFO - 26/02/17 20:44:48 INFO PythonRunner: Times: total = 1784, boot = 521, init = 1244, finish = 19
+[2026-02-17T20:44:49.412+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.412+0400] {subprocess.py:93} INFO - Scaling row group sizes to 36.19% for 21 writers
+[2026-02-17T20:44:49.423+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.423+0400] {subprocess.py:93} INFO - Scaling row group sizes to 38.00% for 20 writers
+[2026-02-17T20:44:49.423+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.424+0400] {subprocess.py:93} INFO - Scaling row group sizes to 40.00% for 19 writers
+[2026-02-17T20:44:49.435+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.435+0400] {subprocess.py:93} INFO - Scaling row group sizes to 42.22% for 18 writers
+[2026-02-17T20:44:49.437+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.439+0400] {subprocess.py:93} INFO - Scaling row group sizes to 44.71% for 17 writers
+[2026-02-17T20:44:49.439+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.439+0400] {subprocess.py:93} INFO - Scaling row group sizes to 47.50% for 16 writers
+[2026-02-17T20:44:49.439+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.439+0400] {subprocess.py:93} INFO - Scaling row group sizes to 50.67% for 15 writers
+[2026-02-17T20:44:49.440+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000014_14' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000014
+[2026-02-17T20:44:49.440+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000007_7' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000007
+[2026-02-17T20:44:49.445+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000007_7: Committed. Elapsed time: 4 ms.
+[2026-02-17T20:44:49.445+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000020_20' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000020
+[2026-02-17T20:44:49.445+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000014_14: Committed. Elapsed time: 3 ms.
+[2026-02-17T20:44:49.446+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000020_20: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.446+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.446+0400] {subprocess.py:93} INFO - Scaling row group sizes to 54.29% for 14 writers
+[2026-02-17T20:44:49.446+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.446+0400] {subprocess.py:93} INFO - Scaling row group sizes to 58.46% for 13 writers
+[2026-02-17T20:44:49.447+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.447+0400] {subprocess.py:93} INFO - Scaling row group sizes to 63.33% for 12 writers
+[2026-02-17T20:44:49.449+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.450+0400] {subprocess.py:93} INFO - Scaling row group sizes to 69.09% for 11 writers
+[2026-02-17T20:44:49.450+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000018_18' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000018
+[2026-02-17T20:44:49.450+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000002_2' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000002
+[2026-02-17T20:44:49.451+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000018_18: Committed. Elapsed time: 15 ms.
+[2026-02-17T20:44:49.451+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000002_2: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.451+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000019_19' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000019
+[2026-02-17T20:44:49.451+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000019_19: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.451+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000011_11' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000011
+[2026-02-17T20:44:49.451+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000011_11: Committed. Elapsed time: 10 ms.
+[2026-02-17T20:44:49.452+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000000_0' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000000
+[2026-02-17T20:44:49.452+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000000_0: Committed. Elapsed time: 2 ms.
+[2026-02-17T20:44:49.452+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000016_16' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000016
+[2026-02-17T20:44:49.456+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.456+0400] {subprocess.py:93} INFO - Scaling row group sizes to 76.00% for 10 writers
+[2026-02-17T20:44:49.457+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.457+0400] {subprocess.py:93} INFO - Scaling row group sizes to 84.44% for 9 writers
+[2026-02-17T20:44:49.468+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000001_1' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000001
+[2026-02-17T20:44:49.468+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000001_1: Committed. Elapsed time: 17 ms.
+[2026-02-17T20:44:49.469+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000016_16: Committed. Elapsed time: 2 ms.
+[2026-02-17T20:44:49.469+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000005_5' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000005
+[2026-02-17T20:44:49.469+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000005_5: Committed. Elapsed time: 20 ms.
+[2026-02-17T20:44:49.470+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000009_9' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000009
+[2026-02-17T20:44:49.470+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000009_9: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.471+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000015_15' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000015
+[2026-02-17T20:44:49.471+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000015_15: Committed. Elapsed time: 2 ms.
+[2026-02-17T20:44:49.484+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+[2026-02-17T20:44:49.484+0400] {subprocess.py:93} INFO - Scaling row group sizes to 95.00% for 8 writers
+[2026-02-17T20:44:49.496+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000017_17' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000017
+[2026-02-17T20:44:49.496+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000013_13' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000013
+[2026-02-17T20:44:49.497+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000017_17: Committed. Elapsed time: 5 ms.
+[2026-02-17T20:44:49.497+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000013_13: Committed. Elapsed time: 1 ms.
+[2026-02-17T20:44:49.502+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000012_12' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000012
+[2026-02-17T20:44:49.503+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000012_12: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.504+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000010_10' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000010
+[2026-02-17T20:44:49.505+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000010_10: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.505+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000003_3' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000003
+[2026-02-17T20:44:49.505+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000004_4' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000004
+[2026-02-17T20:44:49.505+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000003_3: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.505+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000004_4: Committed. Elapsed time: 0 ms.
+[2026-02-17T20:44:49.506+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 15.0 in stage 0.0 (TID 15). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.506+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 2.0 in stage 0.0 (TID 2). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.508+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 7.0 in stage 0.0 (TID 7). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.512+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 1.0 in stage 0.0 (TID 1). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.516+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 9.0 in stage 0.0 (TID 9). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.517+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000006_6' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000006
+[2026-02-17T20:44:49.517+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000021_21' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000021
+[2026-02-17T20:44:49.517+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000006_6: Committed. Elapsed time: 1 ms.
+[2026-02-17T20:44:49.517+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000021_21: Committed. Elapsed time: 1 ms.
+[2026-02-17T20:44:49.522+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileOutputCommitter: Saved output of task 'attempt_20260217204446247633667130461244_0000_m_000008_8' to file:/home/sahiba/airflow-medical/data/silver/rep_tb_parquet/_temporary/0/task_20260217204446247633667130461244_0000_m_000008
+[2026-02-17T20:44:49.522+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkHadoopMapRedUtil: attempt_20260217204446247633667130461244_0000_m_000008_8: Committed. Elapsed time: 8 ms.
+[2026-02-17T20:44:49.523+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 14.0 in stage 0.0 (TID 14). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.523+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 10.0 in stage 0.0 (TID 10). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.523+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 17.0 in stage 0.0 (TID 17). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.523+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 13.0 in stage 0.0 (TID 13). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.525+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 18.0 in stage 0.0 (TID 18). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.526+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 4.0 in stage 0.0 (TID 4). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.527+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.527+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 16.0 in stage 0.0 (TID 16). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.527+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 8.0 in stage 0.0 (TID 8). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.528+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 12.0 in stage 0.0 (TID 12). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.529+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 6.0 in stage 0.0 (TID 6). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.530+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 5.0 in stage 0.0 (TID 5). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.534+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 21.0 in stage 0.0 (TID 21). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.535+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 3.0 in stage 0.0 (TID 3). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.535+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 19.0 in stage 0.0 (TID 19). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.536+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 11.0 in stage 0.0 (TID 11). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.536+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO Executor: Finished task 20.0 in stage 0.0 (TID 20). 3308 bytes result sent to driver
+[2026-02-17T20:44:49.553+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 9.0 in stage 0.0 (TID 9) in 3013 ms on 10.255.255.254 (executor driver) (1/22)
+[2026-02-17T20:44:49.556+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 15.0 in stage 0.0 (TID 15) in 3014 ms on 10.255.255.254 (executor driver) (2/22)
+[2026-02-17T20:44:49.558+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 3025 ms on 10.255.255.254 (executor driver) (3/22)
+[2026-02-17T20:44:49.558+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 14.0 in stage 0.0 (TID 14) in 3017 ms on 10.255.255.254 (executor driver) (4/22)
+[2026-02-17T20:44:49.559+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 10.0 in stage 0.0 (TID 10) in 3020 ms on 10.255.255.254 (executor driver) (5/22)
+[2026-02-17T20:44:49.560+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 3026 ms on 10.255.255.254 (executor driver) (6/22)
+[2026-02-17T20:44:49.562+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 17.0 in stage 0.0 (TID 17) in 3020 ms on 10.255.255.254 (executor driver) (7/22)
+[2026-02-17T20:44:49.565+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 18.0 in stage 0.0 (TID 18) in 3020 ms on 10.255.255.254 (executor driver) (8/22)
+[2026-02-17T20:44:49.566+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 7.0 in stage 0.0 (TID 7) in 3028 ms on 10.255.255.254 (executor driver) (9/22)
+[2026-02-17T20:44:49.567+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 13.0 in stage 0.0 (TID 13) in 3026 ms on 10.255.255.254 (executor driver) (10/22)
+[2026-02-17T20:44:49.567+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 53717
+[2026-02-17T20:44:49.569+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 6.0 in stage 0.0 (TID 6) in 3034 ms on 10.255.255.254 (executor driver) (11/22)
+[2026-02-17T20:44:49.570+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 4.0 in stage 0.0 (TID 4) in 3036 ms on 10.255.255.254 (executor driver) (12/22)
+[2026-02-17T20:44:49.572+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 3050 ms on 10.255.255.254 (executor driver) (13/22)
+[2026-02-17T20:44:49.572+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 8.0 in stage 0.0 (TID 8) in 3035 ms on 10.255.255.254 (executor driver) (14/22)
+[2026-02-17T20:44:49.573+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 12.0 in stage 0.0 (TID 12) in 3033 ms on 10.255.255.254 (executor driver) (15/22)
+[2026-02-17T20:44:49.574+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 5.0 in stage 0.0 (TID 5) in 3039 ms on 10.255.255.254 (executor driver) (16/22)
+[2026-02-17T20:44:49.576+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 19.0 in stage 0.0 (TID 19) in 3032 ms on 10.255.255.254 (executor driver) (17/22)
+[2026-02-17T20:44:49.579+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 21.0 in stage 0.0 (TID 21) in 3032 ms on 10.255.255.254 (executor driver) (18/22)
+[2026-02-17T20:44:49.579+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 16.0 in stage 0.0 (TID 16) in 3037 ms on 10.255.255.254 (executor driver) (19/22)
+[2026-02-17T20:44:49.580+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 3046 ms on 10.255.255.254 (executor driver) (20/22)
+[2026-02-17T20:44:49.584+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 20.0 in stage 0.0 (TID 20) in 3038 ms on 10.255.255.254 (executor driver) (21/22)
+[2026-02-17T20:44:49.585+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSetManager: Finished task 11.0 in stage 0.0 (TID 11) in 3046 ms on 10.255.255.254 (executor driver) (22/22)
+[2026-02-17T20:44:49.586+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSchedulerImpl: Removed TaskSet 0.0 whose tasks have all completed, from pool
+[2026-02-17T20:44:49.621+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO DAGScheduler: ResultStage 0 (parquet at NativeMethodAccessorImpl.java:0) finished in 3216 ms
+[2026-02-17T20:44:49.626+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+[2026-02-17T20:44:49.627+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSchedulerImpl: Canceling stage 0
+[2026-02-17T20:44:49.628+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+[2026-02-17T20:44:49.633+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO DAGScheduler: Job 0 finished: parquet at NativeMethodAccessorImpl.java:0, took 3251.098482 ms
+[2026-02-17T20:44:49.640+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileFormatWriter: Start to commit write Job be2b07f8-1813-4170-b0f9-d7e81da782ef.
+[2026-02-17T20:44:49.693+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileFormatWriter: Write Job be2b07f8-1813-4170-b0f9-d7e81da782ef committed. Elapsed time: 51 ms.
+[2026-02-17T20:44:49.701+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO FileFormatWriter: Finished processing stats for write job be2b07f8-1813-4170-b0f9-d7e81da782ef.
+[2026-02-17T20:44:49.711+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkContext: SparkContext is stopping with exitCode 0 from stop at NativeMethodAccessorImpl.java:0.
+[2026-02-17T20:44:49.743+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkUI: Stopped Spark web UI at http://10.255.255.254:4040
+[2026-02-17T20:44:49.811+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+[2026-02-17T20:44:49.847+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO MemoryStore: MemoryStore cleared
+[2026-02-17T20:44:49.848+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO BlockManager: BlockManager stopped
+[2026-02-17T20:44:49.864+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO BlockManagerMaster: BlockManagerMaster stopped
+[2026-02-17T20:44:49.868+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+[2026-02-17T20:44:49.893+0400] {subprocess.py:93} INFO - 26/02/17 20:44:49 INFO SparkContext: Successfully stopped SparkContext (Uptime: 14841 ms)
+[2026-02-17T20:44:50.838+0400] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-02-17T20:44:50.866+0400] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=silver_tb_dag, task_id=silver_excel_to_parquet, execution_date=20260217T164429, start_date=20260217T164433, end_date=20260217T164450
+[2026-02-17T20:44:50.921+0400] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-17T20:44:50.929+0400] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
